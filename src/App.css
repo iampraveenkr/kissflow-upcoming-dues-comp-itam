@@ -1,0 +1,112 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* .custom-table {
+  margin-top: -20px !important;
+  font-family: 'Inter', sans-serif !important;
+  margin-right: -50px !important;
+  margin-bottom: 0px !important;
+  margin-left: -15px !important;
+} */
+
+.custom-table {
+  /* margin-top: -20px !important; */
+  font-family: 'Inter', sans-serif !important;
+  width: 100% !important;
+  /* margin-right: -50px !important; */
+}
+
+.ant-table-thead .ant-table-cell {
+  background-color: White !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.ant-table-cell {
+  padding-top: 0px; /* Adjust the top padding to shorten the row height */
+  padding-bottom: 0px; /* Adjust the bottom padding to shorten the row height */
+  line-height: 1 !important; /* Adjust the Line height to control the spacing between lines of text */
+  font-family: 'Inter', sans-serif !important;
+  font-size: 12px !important;
+  font-weight: 600;
+}
+
+.ant-table-tbody > tr > td {
+  border-bottom: none !important; /* Remove the bottom border for table cells */
+  font-family: 'Inter', sans-serif !important;
+}
+
+.ant-table-thead > tr > th {
+  border: none !important; /* Remove borders for table headers */
+  font-family: 'Inter', sans-serif !important;
+}
+
+.upcoming-dues-container {
+  margin-bottom: 20px !important; /* Adjust the margin as needed */
+}
+
+.separator-line {
+  width: 100% !important;
+  border-top: 1px solid #ccc !important; /* Grey color separator line */
+  margin: 10px 0 !important; /* Adjust the margin as needed */
+}
+
+
+.cardTitle{
+  font-family: 'Inter', sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  max-height: 300px;
+  padding-left: 0px;
+  padding-right: 0px;
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+.tag-class {
+  padding: 0;
+  line-height: 1;
+}
+.buttonFont{
+  font-family: 'Inter', sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 400 !important;
+}
+
+.ant-table-thead th {
+  color: #545c6b !important;
+  font-family: 'Inter', sans-serif !important;
+}
